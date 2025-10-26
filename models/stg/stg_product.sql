@@ -2,7 +2,7 @@
 
 select
     product_id::integer as product_id,
-    product_name as product_name,
     category as category,
-    price::numeric as price
+    weight_range as weight_range,
+    daily_price::float as daily_price
 from {{ ref('product') }}

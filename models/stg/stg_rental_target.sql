@@ -1,8 +1,8 @@
 {{ config(materialized='view') }}
 
 select
-    target_id::integer as target_id,
-    location_id::integer as location_id,
-    month as month,
-    target_rentals::integer as target_rentals
+    year::integer as year,
+    category as category,
+    weight_range as weight_range,
+    target_revenue::float as target_revenue
 from {{ ref('rental_target') }}

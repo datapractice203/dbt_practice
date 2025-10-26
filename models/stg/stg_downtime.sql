@@ -1,9 +1,9 @@
 {{ config(materialized='view') }}
 
 select
-    downtime_id::integer as downtime_id,
+    downtime_id as downtime_id,
     product_id::integer as product_id,
-    start_time::timestamp as start_time,
-    end_time::timestamp as end_time,
-    reason as reason
+    try_to_date(downtime_start) as downtime_start,
+    try_to_date(downtime_end) as downtime_end,
+    downtime_days::integer as downtime_days
 from {{ ref('downtime') }}
