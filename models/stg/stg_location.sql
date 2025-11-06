@@ -3,4 +3,4 @@
 select
     location_id::integer as location_id,
     location_name as location_name
-from {{ ref('location') }}
+from {{ ref('raw_location') }}

@@ -9,4 +9,4 @@ select
     try_to_date(delivery_date) as delivery_date,
     destination_city as destination_city,
     destination_zip as destination_zip
-from {{ ref('shipment') }}
+from {{ ref('raw_shipment') }}

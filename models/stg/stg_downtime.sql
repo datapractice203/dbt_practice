@@ -6,4 +6,4 @@ select
     try_to_date(downtime_start) as downtime_start,
     try_to_date(downtime_end) as downtime_end,
     downtime_days::integer as downtime_days
-from {{ ref('downtime') }}
+from {{ ref('raw_downtime') }}

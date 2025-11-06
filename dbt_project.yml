@@ -30,15 +30,11 @@ clean-targets:         # directories to be removed by `dbt clean`
 # files using the `{{ config(...) }}` macro.
 models:
   dbt_practice:
-    src:
-      +schema: src
+    raw:
       +materialized: view
     stg:
-      +schema: stg
       +materialized: view
     int:
-      +schema: int
       +materialized: view
     mrt:
-      +schema: mrt
       +materialized: view

@@ -10,4 +10,4 @@ select
     rental_days::integer as rental_days,
     daily_rate::float as daily_rate,
     total_rental_cost::float as total_rental_cost
-from {{ ref('rental') }}
+from {{ ref('raw_rental') }}

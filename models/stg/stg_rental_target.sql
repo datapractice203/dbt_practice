@@ -5,4 +5,4 @@ select
     category as category,
     weight_range as weight_range,
     target_revenue::float as target_revenue
-from {{ ref('rental_target') }}
+from {{ ref('raw_rental_target') }}
